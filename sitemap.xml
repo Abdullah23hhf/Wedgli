@@ -1,140 +1,123 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://wedgli.com/about.html</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://wedgli.com/ai-student-discounts-2026.html</loc>
+    <lastmod>2026-11-08</lastmod>
+  </url>
+  <url>
+    <loc>https://wedgli.com/appliance-storage-cabinet-guide.html</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://wedgli.com/bathroom-decluttering-guide.html</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://wedgli.com/black-friday-student-deals-2026.html</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://wedgli.com/cabinet-free-kitchen-guide.html</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://wedgli.com/christmas-decoration-storage-guide.html</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://wedgli.com/command-hooks-guide.html</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://wedgli.com/contact.html</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://wedgli.com/disclaimer.html</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://wedgli.com/entryway-organization-guide.html</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://wedgli.com/garage-organization-guide.html</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://wedgli.com/hanging-closet-organizer-guide.html</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://wedgli.com/home-office-organization-guide.html</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
     <loc>https://wedgli.com/</loc>
-    <lastmod>2026-11-21</lastmod>
-    <priority>1.0</priority>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://wedgli.com/jewelry-organization-guide.html</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://wedgli.com/kids-room-organization-guide.html</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://wedgli.com/linen-closet-organization-guide.html</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://wedgli.com/magnetic-storage-guide.html</loc>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://wedgli.com/new-year-declutter-checklist.html</loc>
     <lastmod>2026-11-21</lastmod>
-    <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://wedgli.com/black-friday-student-deals-2026.html</loc>
-    <lastmod>2026-11-22</lastmod>
-    <priority>0.9</priority>
+    <loc>https://wedgli.com/pantry-organization-guide.html</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://wedgli.com/privacy-policy.html</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://wedgli.com/small-apartment-storage-guide.html</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://wedgli.com/small-closet-guide.html</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://wedgli.com/storage-bins-guide.html</loc>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://wedgli.com/streaming-student-discounts-2026.html</loc>
     <lastmod>2026-11-09</lastmod>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://wedgli.com/ai-student-discounts-2026.html</loc>
-    <lastmod>2026-10-19</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://wedgli.com/appliance-storage-cabinet-guide.html</loc>
-    <lastmod>2026-10-30</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://wedgli.com/bathroom-decluttering-guide.html</loc>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://wedgli.com/cabinet-free-kitchen-guide.html</loc>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://wedgli.com/christmas-decoration-storage-guide.html</loc>
-    <lastmod>2026-10-30</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://wedgli.com/command-hooks-guide.html</loc>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://wedgli.com/entryway-organization-guide.html</loc>
-    <lastmod>2026-10-30</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://wedgli.com/garage-organization-guide.html</loc>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://wedgli.com/hanging-closet-organizer-guide.html</loc>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://wedgli.com/home-office-organization-guide.html</loc>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://wedgli.com/jewelry-organization-guide.html</loc>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://wedgli.com/kids-room-organization-guide.html</loc>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://wedgli.com/linen-closet-organization-guide.html</loc>
-    <lastmod>2026-10-30</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://wedgli.com/magnetic-storage-guide.html</loc>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://wedgli.com/pantry-organization-guide.html</loc>
-    <lastmod>2026-10-30</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://wedgli.com/small-apartment-storage-guide.html</loc>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://wedgli.com/small-closet-guide.html</loc>
-    <lastmod>2026-10-30</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://wedgli.com/storage-bins-guide.html</loc>
-    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://wedgli.com/studio-furniture-guide.html</loc>
-    <lastmod>2026-10-30</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://wedgli.com/tiny-house-storage-guide.html</loc>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://wedgli.com/under-bed-storage-guide.html</loc>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://wedgli.com/about.html</loc>
-    <lastmod>2026-10-19</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://wedgli.com/contact.html</loc>
-    <lastmod>2026-10-19</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://wedgli.com/privacy-policy.html</loc>
-    <lastmod>2026-10-30</lastmod>
-    <priority>0.3</priority>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://wedgli.com/terms.html</loc>
-    <lastmod>2026-10-19</lastmod>
-    <priority>0.3</priority>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
-    <loc>https://wedgli.com/disclaimer.html</loc>
-    <lastmod>2026-10-30</lastmod>
-    <priority>0.3</priority>
+    <loc>https://wedgli.com/tiny-house-storage-guide.html</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://wedgli.com/under-bed-storage-guide.html</loc>
+    <lastmod>2026-12-12</lastmod>
   </url>
 </urlset>
